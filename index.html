@@ -1,25 +1,25 @@
-!DOCTYPE html>
+! Microphone allow >
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My JARVIS</title>
 <style>
-body {
-  background: #071426;
-  color: #00eaff;
-  font-family: Arial;
-  text-align: center;
-  padding: 40px 10px;
+body {  
+background: #071426;  
+color: #00eaff;  
+font-family: Arial;  
+text-align: center;  
+padding: 40px 10px;
 }
 h1 { margin-top: 50px; }
-button {
-  background: #00bcd4;
-  color: #001522;
-  border: 0;
-  padding: 16px 28px;
-  border-radius: 12px;
-  font-size: 18px;
+button {  
+background: #00bcd4;  
+color: #001522;  
+border: 0;  
+padding: 16px 28px;  
+border-radius: 12px;  
+font-size: 18px;
 }
 </style>
 </head>
@@ -28,17 +28,15 @@ button {
 <p>आपका हिंदी Voice Assistant</p>
 <button onclick="speak()">JARVIS से बात करें</button>
 <p id="answer">नमस्ते! मैं तैयार हूँ।</p>
-
 <script>
-function speak() {
-  const msg = new SpeechSynthesisUtterance(
-    "नमस्ते! मैं आपका जार्विस हूँ।"
-  );
-  msg.lang = "hi-IN";
-  speechSynthesis.speak(msg);
+function speak() {  
+const msg = new SpeechSynthesisUtterance(    
+"नमस्ते! मैं आपका जार्विस हूँ।"  
+);  
+msg.lang = "hi-IN";  
+speechSynthesis.speak(msg);
 }
 </script>
 </body>
 </html>
-
 HTML
